@@ -2,7 +2,7 @@ Container Runtime (CRI) Ansible
 ================================
 
 Author:  Timothy C. Arland <tcarland at gmail dot com>
-Version: 26.11.21
+Version: 26.12.23
 
 An Ansible playbook for installing container engines such as *Containerd*
 or *cri-o*.
@@ -21,14 +21,14 @@ only supports *containerd*.
 
 ## Components Matrix
 
-- ***runc*** [v1.5.3](https://github.com/opencontainers/runc)
-- ***containerd*** [v2.4.2](https://github.com/containerd/containerd)
+- ***runc*** [v1.6.1](https://github.com/opencontainers/runc)
+- ***containerd*** [v2.4.4](https://github.com/containerd/containerd)
 - ***cni-plugins*** [v1.10.0](https://github.com/containernetworking/plugins)
-- ***cri-tools*** [v1.37.0](https://github.com/kubernetes-sigs/cri-tools)
-- ***nerdctl*** *optional* [v2.4.2](https://github.com/containerd/nerdctl)
-- ***buildkit*** *optional* [v0.35.1](https://github.com/moby/buildkit)
-- ***rootlesskit*** *optional* [v3.3.0](https://github.com/rootless-containers/rootlesskit)
-- ***slirp4netns*** *optional* [v1.3.7](https://github.com/rootless-containers/slirp4netns)
+- ***cri-tools*** [v1.38.0](https://github.com/kubernetes-sigs/cri-tools)
+- ***nerdctl*** *optional* [v2.4.5](https://github.com/containerd/nerdctl)
+- ***buildkit*** *optional* [v0.35.2](https://github.com/moby/buildkit)
+- ***rootlesskit*** *optional* [v3.4.0](https://github.com/rootless-containers/rootlesskit)
+- ***slirp4netns*** *optional* [v1.3.8](https://github.com/rootless-containers/slirp4netns)
 
 <br>
 
