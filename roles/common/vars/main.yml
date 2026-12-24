@@ -1,17 +1,17 @@
 ---
-cri_ansible_version: 'v26.11.21'
+cri_ansible_version: 'v26.12.23'
 
 # note mismatched use of 'v' on version is intentional
-containerd_version: '2.4.2'
+containerd_version: '2.4.4'
 containerd_url: 'https://github.com/containerd/containerd/releases/download/v{{ containerd_version }}'
 containerd_archive: 'containerd-{{ containerd_version }}-linux-amd64.tar.gz'
 containerd_sha256: '{{ containerd_url }}/{{ containerd_archive }}.sha256sum'
 containerd_service_file: 'https://raw.githubusercontent.com/containerd/containerd/main/containerd.service'
 containerd_service_target: '/etc/systemd/system/containerd.service'
 
-runc_version: "v1.5.3"
+runc_version: "v1.6.1"
 runc_url: "https://github.com/opencontainers/runc/releases/download/{{ runc_version }}/runc.amd64"
-runc_sha256: '50dcc0b257d724fe07f3852c2dda52340223f038227c7572644eec870741223e'
+runc_sha256: '6365b6142b042ad76e8bee7e9d2e55713f6ff67e7a764590257fc70b1a63fac8'
 
 cni_plugin_version: 'v1.10.0'
 cni_plugin_url: 'https://github.com/containernetworking/plugins/releases/download/{{ cni_plugin_version }}'
@@ -19,33 +19,33 @@ cni_plugin_archive: 'cni-plugins-linux-amd64-{{ cni_plugin_version }}.tgz'
 cni_plugin_sha256: '{{ cni_plugin_url }}/cni-plugins-linux-amd64-{{ cni_plugin_version }}.tgz.sha256'
 cni_plugin_target: '/opt/cni/bin'
 
-cri_tools_version: 'v1.37.0'
+cri_tools_version: 'v1.38.0'
 cri_tools_url: 'https://github.com/kubernetes-sigs/cri-tools/releases/download/{{ cri_tools_version }}'
 cri_tools_archive: 'crictl-{{ cri_tools_version }}-linux-amd64.tar.gz'
 cri_tools_sha256: '{{ cri_tools_url }}/{{ cri_tools_archive }}.sha256'
 
 # note intentional mismatched use of 'v' on version
-nerdctl_version: '2.4.2'
+nerdctl_version: '2.4.5'
 nerdctl_url: 'https://github.com/containerd/nerdctl/releases/download/v{{ nerdctl_version }}'
 nerdctl_archive: 'nerdctl-{{ nerdctl_version }}-linux-amd64.tar.gz'
-nerdctl_sha256: '41a66995888043c0ba05f8061574eaba1b9e06b9b21c2a238215179df2728d3f'
+nerdctl_sha256: '95ca9df6e7f87f0ead6408a4394078bc15df10ac3c7dee694ff09fd36a8ea343'
 nerdctl_full_archive: 'nerdctl-full-{{ nerdctl_version }}-linux-amd64.tar.gz'
-nerdctl_full_sha256: '1f12c1a5840744fdf7029483c55a69813d44aa2ec1ef879d52d81ff6a3049ecd'
+nerdctl_full_sha256: 'b1469806059d46646877fe02981a943d41a35c99cf87d1fc18966ac893bcf9b1'
 
-buildkit_version: 'v0.35.1'
+buildkit_version: 'v0.35.2'
 buildkit_url: 'https://github.com/moby/buildkit/releases/download/{{ buildkit_version }}'
 buildkit_archive: 'buildkit-{{ buildkit_version }}.linux-amd64.tar.gz'
-buildkit_sha256: 'b248c2b91698aafef11818fe8b681dc5e341581f7d5676709ff45ca1f29b0408'
+buildkit_sha256: '4c4f173e211d644cc02b04f6af5701d570888edcc28509e2b2835fa1cff49b67'
 
-rootlesskit_version: 'v3.3.0'
+rootlesskit_version: 'v3.4.0'
 rootlesskit_url: 'https://github.com/rootless-containers/rootlesskit/releases/download/{{ rootlesskit_version }}'
 rootlesskit_archive: 'rootlesskit-x86_64.tar.gz'
-rootlesskit_sha256: '0e757c8f80510d764df8c9a5f169805580b48d02329f0a200900e261ecec27ed'
+rootlesskit_sha256: '1a0a0f65c557f0a4af408e2843b9d6ffbef7a14b31b97e8a0d1c42a8339a736a'
 
-slirp4netns_version: 'v1.3.7'
+slirp4netns_version: 'v1.3.8'
 slirp4netns_url: 'https://github.com/rootless-containers/slirp4netns/releases/download/{{ slirp4netns_version }}'
 slirp4netns_binary: 'slirp4netns-x86_64'
-slirp4netns_sha256: '1c177694fe6bf299debfd8ff601a2ee3c4f7554d9983acdf1f854a6b34d53e70'
+slirp4netns_sha256: 'ceb1be636223078d3f7bac59ac65dc316b4d8b04291ba2781553c52b8199309a'
 
 cri_apt_packages:
   - net-tools
